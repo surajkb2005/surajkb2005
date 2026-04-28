@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 
 - 📫 How to reach me **skbanavalikar2105@gmail.com**
 
-- 📄 Know about my experiences [resume_link](resume_link)
+- 📄 Know about my experiences [https://surajkb2005.github.io/Resume/](https://surajkb2005.github.io/Resume)
 
 - ⚡ Fun fact **Loves to teach on youtube**
 
